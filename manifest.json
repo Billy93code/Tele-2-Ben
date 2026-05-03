@@ -1,0 +1,25 @@
+{
+  "id": "/",
+  "name": "נתיב נגיש במרכז",
+  "short_name": "נתיב נגיש",
+  "lang": "he",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui", "browser"],
+  "background_color": "#f6fbff",
+  "theme_color": "#0b56b8",
+  "description": "שירותי בית נגישים במרכז עם אזורי שירות, מידע שימושי, שאלות נפוצות ודפי ערים ייעודיים.",
+  "categories": ["services", "reference", "utilities"],
+  "orientation": "portrait-primary",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
